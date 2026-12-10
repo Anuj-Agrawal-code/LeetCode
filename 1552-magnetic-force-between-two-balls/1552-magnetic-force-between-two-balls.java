@@ -47,6 +47,9 @@ class Solution {
                 balls--;
                 prevBall = arr[i];
             }
+
+            if(balls == 0)
+                break;
         }
         return balls <= 0;
     }
