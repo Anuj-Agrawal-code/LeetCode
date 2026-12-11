@@ -14,10 +14,8 @@ class Solution {
             else
             {
                 max = Math.max(max, j - i);
-                i = j;
-                i++;
                 j++;
-
+                i = j;
             }
         }
         max = Math.max(max, j - i);
