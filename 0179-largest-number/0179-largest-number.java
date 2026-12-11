@@ -13,12 +13,12 @@ class Solution {
         if (arr[0].equals("0")) 
             return "0";
 
-        String ans = "";
+        StringBuilder ans = new StringBuilder();
 
-        for (int i = 0; i < arr.length; i++) 
-            ans += arr[i];
-        
+        for (int i = 0; i < arr.length; i++) {
+            ans.append(arr[i]);
+        }
 
-        return ans;
+        return ans.toString();
     }
 }
