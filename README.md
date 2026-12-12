@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0141-linked-list-cycle](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0189-rotate-array](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0283-move-zeroes) |
 | [0881-boats-to-save-people](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0881-boats-to-save-people) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0509-fibonacci-number) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0179-largest-number) |
+| [0189-rotate-array](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
