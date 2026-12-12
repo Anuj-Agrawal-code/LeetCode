@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/1207-unique-number-of-occurrences) |
+| [2418-sort-the-people](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/2418-sort-the-people) |
 ## Linked List
 |  |
 | ------- |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
 | [1652-defuse-the-bomb](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/1652-defuse-the-bomb) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2418-sort-the-people](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/2418-sort-the-people) |
 | [2574-left-and-right-sum-differences](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 ## Backtracking
 |  |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [2418-sort-the-people](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/2418-sort-the-people) |
 ## Binary Search
 |  |
 | ------- |
@@ -164,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0881-boats-to-save-people](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/0881-boats-to-save-people) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
+| [2418-sort-the-people](https://github.com/Anuj-Agrawal-code/LeetCode/tree/master/2418-sort-the-people) |
 ## Stack
 |  |
 | ------- |
